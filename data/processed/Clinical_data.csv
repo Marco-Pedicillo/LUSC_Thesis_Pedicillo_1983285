@@ -1,0 +1,107 @@
+﻿PatientID;year_of_birth;age_at_diagnosis;year_of_diagnosis;year_of_death;gender;race;ethnicity;Survival;Death;vital_status;days_to_last_follow_up;ajcc_pathologic_stage;ajcc_pathologic_t;ajcc_pathologic_n;ajcc_pathologic_m;cigarettes_per_day;pack_years_smoked;tobacco_smoking_year_started;tobacco_smoking_year_stopped;years_smoked;tobacco_smoking_history_indicator
+TCGA-18-3406-01A-01T-0981-13;1936;24477;2003;2004;male;white;not hispanic or latino;371;0;Dead;NA;Stage IA;T1;N0;M0;10,95890411;200;1951;NA;NA;Current reformed smoker for < or = 15 years
+TCGA-18-3407-01A-01T-0981-13;1931;26615;2003;2003;male;asian;not hispanic or latino;227;0;Dead;NA;Stage IB;T2;N0;M0;2,191780822;40;NA;1988;NA;Current reformed smoker for > 15 years
+TCGA-18-3408-01A-01T-0981-13;1927;28171;2004;NA;female;white;not hispanic or latino;2466;0;Dead;2099;Stage IB;T2;N0;M0;1,643835616;30;NA;2004;NA;Current reformed smoker for < or = 15 years
+TCGA-18-3410-01A-01T-0981-13;1923;29827;2004;2004;male;NA;NA;146;0;Dead;NA;Stage IIB;T3;N0;M0;NA;NA;NA;NA;NA;Current reformed smoker for > 15 years
+TCGA-18-3411-01A-01T-0981-13;1942;23370;2005;NA;female;NA;NA;1415;1;Alive;3576;Stage IIIA;T2;N2;M0;2,739726027;50;NA;NA;NA;Current smoker
+TCGA-18-3412-01A-01T-0981-13;1953;19025;2005;2005;male;white;not hispanic or latino;345;0;Dead;NA;Stage IB;T2;N0;M0;1,369863014;25;NA;1995;NA;Current reformed smoker for < or = 15 years
+TCGA-18-3414-01A-01T-0981-13;1932;26938;2005;2006;male;asian;not hispanic or latino;716;0;Dead;NA;Stage IV;T4;N1;M1;1,369863014;25;NA;1997;NA;Current reformed smoker for < or = 15 years
+TCGA-18-3415-01A-01T-0981-13;1929;28430;2006;NA;male;NA;NA;1810;0;Dead;1810;Stage IB;T2;N0;M0;1,643835616;30;NA;1975;NA;Current reformed smoker for > 15 years
+TCGA-18-3416-01A-01T-0981-13;1923;30435;2006;NA;male;NA;NA;862;0;Dead;956;Stage IIB;T2;N1;M0;2,191780822;40;NA;NA;NA;Current reformed smoker for > 15 years
+TCGA-18-3419-01A-01T-0981-13;1934;26813;2007;NA;male;NA;NA;49;1;Alive;2811;Stage IIB;T2;N1;M0;2,739726027;50;NA;2002;NA;Current reformed smoker for < or = 15 years
+TCGA-18-3421-01A-01T-0981-13;1942;23972;2007;NA;male;white;not hispanic or latino;1331;1;Alive;2645;Stage IB;T2;N0;M0;2,191780822;40;NA;2007;NA;Current reformed smoker for < or = 15 years
+TCGA-18-4086-01A-01T-1557-13;1945;23731;2009;2009;male;NA;NA;85;0;Dead;NA;Stage IB;T2;N0;M0;1,643835616;30;NA;2001;NA;Current reformed smoker for < or = 15 years
+TCGA-21-1075-01A-01T-1557-13;1945;21093;2002;NA;male;white;not hispanic or latino;2133;1;Alive;2134;Stage IIB;T2;N1;M0;4,054794521;74;NA;NA;NA;Current smoker
+TCGA-21-1076-01A-01T-1557-13;1951;19863;2005;NA;female;white;not hispanic or latino;1852;1;Alive;1852;Stage IB;T2;N0;M0;1,917808219;35;NA;1994;NA;Current reformed smoker for < or = 15 years
+TCGA-21-1077-01A-01T-1557-13;1942;23523;2006;2008;male;white;not hispanic or latino;1058;0;Dead;1058;Stage IIB;T2;N1;M0;3,068493151;56;NA;1996;NA;Current reformed smoker for < or = 15 years
+TCGA-21-1078-01A-01T-1557-13;1929;28125;2006;2007;male;white;not hispanic or latino;473;0;Dead;474;Stage IB;T2;N0;M0;0,493150685;9;1947;2006;59;Current reformed smoker for < or = 15 years
+TCGA-21-1079-01A-01T-1557-13;1924;26176;1995;1997;male;white;not hispanic or latino;964;0;Dead;965;Stage IIIA;T3;N0;M0;4,383561644;80;NA;1980;NA;Current reformed smoker for > 15 years
+TCGA-21-1080-01A-01T-1557-13;1930;24253;1996;NA;male;white;not hispanic or latino;3724;1;Alive;3724;Stage IB;T2;N0;M0;5,479452055;100;NA;1991;NA;Current reformed smoker for < or = 15 years
+TCGA-21-1083-01A-01T-1557-13;1922;27708;1997;2000;male;white;not hispanic or latino;1315;0;Dead;267;Stage IA;T1;N0;M0;13,15068493;240;NA;NA;NA;Current smoker
+TCGA-22-0940-01A-01T-1557-13;1929;26272;2000;2001;male;white;not hispanic or latino;669;0;Dead;608;Stage IIA;T1;N1;M0;1,369863014;25;1948;1972;24;Current reformed smoker for > 15 years
+TCGA-22-0944-01A-01T-1557-13;1939;22329;2000;2000;male;white;not hispanic or latino;223;0;Dead;223;Stage IB;T2;N0;M0;2,082191781;38;1970;NA;NA;Current smoker
+TCGA-22-1011-01A-01T-1557-13;1928;26732;2001;2001;male;white;not hispanic or latino;53;0;Dead;53;Stage IB;T2;N0;M0;4,547945205;83;1946;NA;NA;Current smoker
+TCGA-22-1012-01A-01T-1557-13;1921;29273;2001;2002;female;white;not hispanic or latino;429;0;Dead;NA;Stage IB;T2;N0;M0;3,287671233;60;1940;2001;61;Current reformed smoker for < or = 15 years
+TCGA-22-4591-01A-01T-1517-13;1921;29250;2001;2002;male;white;NA;622;0;Dead;623;Stage IIIA;T3;N2;M0;NA;NA;1933;NA;NA;Current smoker
+TCGA-22-4594-01A-01T-1517-13;1942;22115;2002;2006;female;NA;NA;1470;0;Dead;1470;Stage IIIA;T3;N2;M0;2,191780822;40;NA;NA;NA;Current reformed smoker for < or = 15 years
+TCGA-22-4595-01A-01T-1517-13;1945;21146;2002;2004;male;white;NA;734;0;Dead;734;Stage IIIA;T3;N2;NA;2,02739726;37;NA;NA;NA;Current smoker
+TCGA-22-4596-01A-01T-1517-13;1933;25448;2002;2002;female;white;NA;17;0;Dead;17;Stage IB;T1b;N0;M0;2,191780822;40;1962;2002;40;Current reformed smoker for < or = 15 years
+TCGA-22-4604-01A-01T-1517-13;1930;26952;2003;2004;male;white;NA;399;0;Dead;NA;Stage IIA;T2a;N1;M0;2,739726027;50;NA;NA;NA;Current smoker
+TCGA-22-4607-01A-01T-1517-13;1928;27601;2003;2004;male;white;NA;587;0;Dead;587;Stage IB;T2a;N0;M0;1,095890411;20;1948;1968;20;Current reformed smoker for > 15 years
+TCGA-33-4532-01A-01T-1517-13;1933;25169;2001;NA;male;white;not hispanic or latino;2524;0;Dead;2524;Stage IB;T2;N0;M0;2,904109589;53;NA;NA;NA;Current smoker
+TCGA-33-4533-01A-01T-1517-13;1925;28001;2001;NA;female;black or african american;not hispanic or latino;3469;1;Alive;4068;Stage IB;T2;N0;M0;2,739726027;50;1940;1990;50;Current reformed smoker for < or = 15 years
+TCGA-33-4538-01A-01T-1517-13;1936;24174;2002;2010;male;white;hispanic or latino;2983;0;Dead;NA;Stage IIIA;T2;N2;M0;2,794520548;51;NA;NA;NA;Current smoker
+TCGA-33-4547-01A-01T-1517-13;1939;25056;2007;NA;male;white;not hispanic or latino;1311;1;Alive;2419;Stage IB;T2;N0;M0;2,191780822;40;1950;1970;20;Current reformed smoker for > 15 years
+TCGA-34-2596-01A-01T-1557-13;1934;25574;2004;2004;male;white;not hispanic or latino;80;0;Dead;80;Stage IIB;T2;N1;M0;3,287671233;60;NA;1974;NA;Current reformed smoker for > 15 years
+TCGA-34-2600-01A-01T-1557-13;1924;28072;2000;2005;female;white;not hispanic or latino;1874;0;Dead;1874;Stage IA;T1;N0;M0;2,739726027;50;NA;1997;NA;Current reformed smoker for < or = 15 years
+TCGA-34-2604-01A-01T-1557-13;1918;29827;1999;2001;female;white;not hispanic or latino;958;0;Dead;958;Stage IB;T2;N0;M0;7,232876712;132;1933;NA;NA;Current smoker
+TCGA-34-2605-01A-01T-1557-13;1930;27833;2006;2008;male;white;not hispanic or latino;881;0;Dead;881;Stage IIIB;T4;N1;M0;3,287671233;60;1946;2006;60;Current reformed smoker for < or = 15 years
+TCGA-34-2608-01A-02T-1557-13;1915;30958;1999;2001;male;white;not hispanic or latino;999;0;Dead;1000;Stage IB;T2;N0;M0;3,287671233;60;NA;1959;NA;Current reformed smoker for > 15 years
+TCGA-34-2609-01A-01T-1557-13;1923;29871;2004;2006;male;black or african american;not hispanic or latino;950;0;Dead;951;Stage IIB;T2;N1;M0;3,287671233;60;1941;2004;63;Current reformed smoker for < or = 15 years
+TCGA-37-3789-01A-01T-0981-13;1941;23782;2006;NA;male;white;not hispanic or latino;13;1;Alive;13;Stage IB;T2;N0;NA;NA;NA;NA;NA;NA;Lifelong Non-smoker
+TCGA-37-3792-01A-01T-0981-13;1937;25502;2006;NA;male;white;not hispanic or latino;12;1;Alive;12;Stage IB;T2;N0;M0;NA;NA;NA;NA;NA;Lifelong Non-smoker
+TCGA-37-4130-01A-01T-1557-13;1954;20652;2010;NA;male;white;not hispanic or latino;246;1;Alive;247;Stage IA;T1b;N0;M0;1,369863014;25;1985;2010;25;Current reformed smoker for < or = 15 years
+TCGA-37-4133-01A-01T-1557-13;1947;23083;2010;NA;male;white;not hispanic or latino;238;1;Alive;238;Stage IIIA;T4;N0;M0;2,191780822;40;1970;2010;40;Current reformed smoker for < or = 15 years
+TCGA-37-4135-01A-01T-1557-13;1942;25041;2010;NA;male;white;not hispanic or latino;207;1;Alive;207;Stage IB;T2a;N0;M0;2,465753425;45;1965;2010;45;Current reformed smoker for < or = 15 years
+TCGA-37-4141-01A-02T-1557-13;1945;24048;2010;NA;female;white;not hispanic or latino;12;1;Alive;12;Stage IA;T1b;N0;M0;NA;NA;NA;NA;NA;Lifelong Non-smoker
+TCGA-43-2578-01A-01T-1557-13;1950;21747;2009;NA;female;white;not hispanic or latino;550;0;Dead;684;Stage IA;T1;N0;M0;3,506849315;64;1968;2000;32;Current reformed smoker for < or = 15 years
+TCGA-43-2581-01A-01T-1557-13;1962;17447;2009;NA;female;white;not hispanic or latino;399;1;Alive;1176;Stage IIIA;T3;N1;M0;1,643835616;30;1979;NA;NA;Current smoker
+TCGA-43-3394-01A-01T-0981-13;1957;19310;2009;NA;male;black or african american;not hispanic or latino;352;0;Dead;822;Stage IB;T2a;N0;M0;0,821917808;15;1979;NA;NA;Current smoker
+TCGA-43-3920-01A-01T-0981-13;1938;26059;2009;NA;male;white;not hispanic or latino;573;1;Alive;1007;Stage IB;T2;N0;M0;2,739726027;50;1959;2009;50;Current reformed smoker for < or = 15 years
+TCGA-46-3768-01A-01T-0981-13;1952;21307;2010;2010;male;white;not hispanic or latino;303;0;Dead;4;Stage IIIA;T3;N1;M0;NA;NA;NA;NA;NA;Current reformed smoker for < or = 15 years
+TCGA-51-4079-01A-01T-1557-13;1936;26899;2009;2009;female;black or african american;not hispanic or latino;15;0;Dead;NA;Stage IB;T2;N0;NA;1,369863014;25;NA;2007;NA;Current reformed smoker for < or = 15 years
+TCGA-51-4080-01A-01T-1557-13;1944;24054;2009;2009;male;black or african american;not hispanic or latino;12;0;Dead;NA;Stage IIIB;T4;N1;NA;NA;NA;NA;2005;NA;Current reformed smoker for < or = 15 years
+TCGA-51-4081-01A-01T-1557-13;1954;20261;2009;NA;male;white;not hispanic or latino;63;1;Alive;911;Stage IIB;T2a;N1;M0;4,383561644;80;NA;NA;NA;Current smoker
+TCGA-56-1622-01A-01T-1557-13;1949;21371;2007;2009;male;white;not hispanic or latino;880;0;Dead;NA;Stage IB;T2;N0;M0;4,712328767;86;1962;2006;44;Current reformed smoker for < or = 15 years
+TCGA-60-2695-01A-01T-1557-13;1935;27211;2009;NA;female;white;not hispanic or latino;473;1;Alive;642;Stage IB;T2;N0;M0;3,506849315;64;1951;1983;32;Current reformed smoker for > 15 years
+TCGA-60-2696-01A-01T-1557-13;1933;27991;2009;2009;female;black or african american;not hispanic or latino;109;0;Dead;109;Stage IIA;T2;N0;M0;0,821917808;15;1955;1985;30;Current reformed smoker for > 15 years
+TCGA-60-2698-01A-01T-1557-13;1931;22800;1993;1993;male;white;NA;311;0;Dead;NA;Stage IIB;T2;N1;M0;NA;NA;NA;1993;NA;Current reformed smoker for < or = 15 years
+TCGA-60-2706-01A-01T-1557-13;1945;21477;2003;NA;male;white;not hispanic or latino;2500;1;Alive;2820;Stage IA;T1;N0;M0;2,794520548;51;1958;NA;NA;Current smoker
+TCGA-60-2708-01A-01T-1557-13;1940;23691;2004;NA;female;white;not hispanic or latino;2082;1;Alive;2447;Stage IIB;T2;N1;M0;1,095890411;20;1963;2003;40;Current reformed smoker for < or = 15 years
+TCGA-60-2710-01A-01T-1557-13;1938;24669;2005;NA;female;white;not hispanic or latino;1685;1;Alive;2024;Stage IIA;T1;N1;M0;3,452054795;63;1963;2005;42;Current reformed smoker for < or = 15 years
+TCGA-60-2711-01A-01T-1557-13;1943;23651;2007;NA;female;white;not hispanic or latino;888;1;Alive;1260;Stage IB;T2;N0;M0;2,136986301;39;1969;2008;39;Current reformed smoker for < or = 15 years
+TCGA-60-2712-01A-01T-1557-13;1927;29131;2006;2006;female;white;not hispanic or latino;274;0;Dead;274;Stage IIB;T2;N1;M0;0,547945205;10;1959;1979;20;Current reformed smoker for > 15 years
+TCGA-60-2713-01A-01T-1557-13;1942;23630;2006;NA;male;white;not hispanic or latino;1456;1;Alive;1731;Stage IB;T2;N0;M0;6,02739726;110;1955;NA;NA;Current smoker
+TCGA-60-2714-01A-01T-1557-13;1940;24169;2006;NA;female;white;not hispanic or latino;512;1;Alive;1531;Stage IIB;T2;N1;M0;4,931506849;90;1960;2005;45;Current reformed smoker for < or = 15 years
+TCGA-60-2716-01A-01T-1557-13;1968;14345;2007;NA;male;NA;not hispanic or latino;1181;1;Alive;1475;Stage IIB;T2;N1;M0;NA;NA;NA;NA;NA;Lifelong Non-smoker
+TCGA-60-2719-01A-01T-1557-13;1924;30379;2007;NA;female;white;not hispanic or latino;931;1;Alive;1297;Stage IB;T1;N0;M0;0,383561644;7;1950;1978;28;Current reformed smoker for > 15 years
+TCGA-60-2720-01A-01T-1557-13;1947;22238;2007;NA;female;white;not hispanic or latino;96;1;Alive;97;Stage IB;T2;N0;M0;6,02739726;110;1967;2007;40;Current reformed smoker for < or = 15 years
+TCGA-60-2721-01A-01T-1557-13;1935;27007;2008;NA;male;white;not hispanic or latino;793;1;Alive;983;Stage IB;T2;N0;M0;5,095890411;93;1946;2008;62;Current reformed smoker for < or = 15 years
+TCGA-60-2722-01A-01T-1557-13;1942;24267;2008;NA;male;white;not hispanic or latino;733;1;Alive;908;Stage IIB;T2;N1;M0;4,931506849;90;NA;2008;NA;Current reformed smoker for < or = 15 years
+TCGA-60-2723-01A-01T-1557-13;1934;27225;2008;NA;female;white;not hispanic or latino;693;1;Alive;1092;Stage IB;T2;N0;M0;3,178082192;58;1949;2008;59;Current reformed smoker for < or = 15 years
+TCGA-60-2724-01A-01T-1557-13;1961;17462;2008;NA;male;white;not hispanic or latino;37;1;Alive;717;Stage IIIA;T3;N1;M0;3,287671233;60;1976;2006;30;Current reformed smoker for < or = 15 years
+TCGA-60-2725-01A-01T-1517-13;1935;27073;2009;NA;male;white;not hispanic or latino;719;1;Alive;816;Stage IB;T2;N0;M0;3,068493151;56;1950;1978;28;Current reformed smoker for > 15 years
+TCGA-66-2727-01A-01T-0981-13;1949;20150;2004;2005;female;NA;NA;516;0;Dead;NA;Stage IB;T2;N0;M0;3,068493151;56;1967;2004;37;Current reformed smoker for < or = 15 years
+TCGA-66-2734-01A-01T-0981-13;1943;22919;2005;NA;female;NA;NA;1311;1;Alive;1311;Stage IB;T2;N0;M0;2,191780822;40;1965;2005;40;Current reformed smoker for < or = 15 years
+TCGA-66-2737-01A-01T-0981-13;1933;26390;2005;NA;male;NA;NA;61;1;Alive;61;Stage IIB;T2;N1;M0;2,191780822;40;1949;1969;20;Current reformed smoker for > 15 years
+TCGA-66-2742-01A-01T-0981-13;1936;25688;2006;NA;male;NA;NA;641;1;Alive;641;Stage IV;T2;N1;M1;2,410958904;44;1956;1991;35;Current reformed smoker for > 15 years
+TCGA-66-2744-01A-01T-0981-13;1935;26084;2006;NA;male;NA;NA;30;1;Alive;30;Stage IIB;T2;N1;M0;3,452054795;63;1956;2006;50;Current reformed smoker for < or = 15 years
+TCGA-66-2753-01A-01T-0981-13;1938;25506;2007;NA;male;NA;NA;31;1;Alive;31;Stage IB;T2;N0;M0;8,876712329;162;1953;2007;54;Current reformed smoker for < or = 15 years
+TCGA-66-2754-01A-01T-0981-13;1940;24471;2007;NA;male;NA;NA;61;1;Alive;61;Stage IIIA;T2;N2;M0;2,191780822;40;1967;2007;40;Current reformed smoker for < or = 15 years
+TCGA-66-2755-01A-01T-1557-13;1944;23348;2007;NA;male;NA;NA;28;1;Alive;28;Stage IB;T2;N0;M0;1,095890411;20;1970;1990;20;Current reformed smoker for > 15 years
+TCGA-66-2758-01A-02T-1557-13;1936;26209;2007;NA;male;NA;NA;638;1;Alive;639;Stage IB;T2;N0;M0;3,068493151;56;1951;2007;56;Current reformed smoker for < or = 15 years
+TCGA-66-2759-01A-01T-1557-13;1941;24287;2007;NA;male;NA;NA;761;1;Alive;762;Stage IIIA;T2;N2;M0;0,876712329;16;1959;1990;31;Current reformed smoker for > 15 years
+TCGA-66-2763-01A-01T-1557-13;1944;23315;2007;NA;female;NA;NA;30;1;Alive;30;Stage IB;T2;N0;M0;2,191780822;40;1967;2007;40;Current reformed smoker for < or = 15 years
+TCGA-66-2765-01A-01T-1557-13;1943;23465;2007;NA;male;NA;NA;61;1;Alive;61;Stage IB;T2;N0;M0;5,917808219;108;1953;2007;54;Current reformed smoker for < or = 15 years
+TCGA-66-2766-01A-01T-1557-13;1953;19814;2007;NA;male;NA;NA;31;1;Alive;31;Stage IIIA;T2;N2;M0;4,383561644;80;1967;2007;40;Current reformed smoker for < or = 15 years
+TCGA-66-2767-01A-01T-1557-13;1945;22888;2007;NA;male;NA;NA;61;1;Alive;61;Stage IIIB;T2;N3;M0;2,356164384;43;1964;2007;43;Current reformed smoker for < or = 15 years
+TCGA-66-2768-01A-01T-1557-13;1950;20970;2007;NA;male;NA;NA;61;1;Alive;61;Stage IIB;T2;N1;M0;NA;NA;NA;NA;NA;Current smoker
+TCGA-66-2770-01A-01T-1557-13;1928;28945;2007;NA;male;NA;NA;700;1;Alive;700;Stage IB;T2;N0;M0;1,369863014;25;1942;1967;25;Current reformed smoker for > 15 years
+TCGA-66-2771-01A-01T-0981-13;1947;22219;2007;NA;male;NA;NA;578;1;Alive;578;Stage IIB;T2;N1;M0;3,835616438;70;1971;2006;35;Current reformed smoker for < or = 15 years
+TCGA-66-2777-01A-01T-1517-13;1936;26085;2007;NA;male;NA;NA;61;1;Alive;61;Stage IB;T2;N0;M0;0,657534247;12;1972;2007;35;Current reformed smoker for < or = 15 years
+TCGA-66-2780-01A-01T-1557-13;1942;23955;2007;2008;male;NA;NA;366;0;Dead;NA;Stage IB;T2;N0;M0;1,534246575;28;1956;1970;14;Current reformed smoker for > 15 years
+TCGA-66-2781-01A-01T-1557-13;1940;24471;2007;NA;male;NA;NA;121;1;Alive;121;Stage IB;T2;N0;M0;4,383561644;80;1954;2007;53;Current reformed smoker for < or = 15 years
+TCGA-66-2782-01A-01T-1557-13;1933;26237;2004;2005;male;NA;NA;365;0;Dead;NA;Stage IIB;T3;N0;M0;2,739726027;50;1954;2004;50;Current reformed smoker for < or = 15 years
+TCGA-66-2783-01A-01T-1517-13;1941;24686;2008;NA;male;NA;NA;759;1;Alive;759;Stage IIIB;T2;N3;M0;3,561643836;65;1960;2003;43;Current reformed smoker for < or = 15 years
+TCGA-66-2785-01A-01T-1557-13;1943;23772;2008;NA;male;NA;NA;59;1;Alive;60;Stage IB;T2;N0;M0;3,835616438;70;NA;2008;NA;Current reformed smoker for < or = 15 years
+TCGA-66-2786-01A-01T-1557-13;1940;25051;2008;NA;female;NA;NA;790;1;Alive;790;Stage IA;T1;N0;M0;4,054794521;74;1959;2007;48;Current reformed smoker for < or = 15 years
+TCGA-66-2787-01A-01T-0981-13;1947;21124;2004;NA;male;NA;NA;1217;1;Alive;1217;Stage IA;T1;N0;M0;2,191780822;40;1964;2004;40;Current reformed smoker for < or = 15 years
+TCGA-66-2788-01A-01T-0981-13;1952;20637;2008;NA;male;NA;NA;699;1;Alive;699;Stage IB;T2;N0;M0;4,383561644;80;1968;2008;40;Current reformed smoker for < or = 15 years
+TCGA-66-2789-01A-01T-0981-13;1935;26753;2008;2008;male;NA;NA;123;0;Dead;NA;Stage IIIB;T1;N3;M0;2,191780822;40;1955;1995;40;Current reformed smoker for < or = 15 years
+TCGA-66-2790-01A-01T-0981-13;1936;26420;2008;NA;male;NA;NA;699;1;Alive;699;Stage IIB;T2;N1;M0;3,123287671;57;1951;2008;57;Current reformed smoker for < or = 15 years
+TCGA-66-2791-01A-01T-0981-13;1942;24138;2008;2008;male;NA;NA;153;0;Dead;NA;Stage IIIB;T2;N3;M0;1,369863014;25;1977;2002;25;Current reformed smoker for < or = 15 years
+TCGA-66-2792-01A-01T-0981-13;1950;21428;2008;NA;male;NA;NA;913;1;Alive;913;Stage IIB;T2;N1;M0;0,547945205;10;1968;2008;40;Current reformed smoker for < or = 15 years
+TCGA-66-2793-01A-01T-1517-13;1940;25111;2008;2008;male;NA;NA;306;0;Dead;NA;Stage IIIB;T4;N1;M0;6,136986301;112;1952;2008;56;Current reformed smoker for < or = 15 years
+TCGA-66-2794-01A-01T-1517-13;1942;23710;2006;NA;male;NA;NA;1645;1;Alive;1645;Stage IIIB;T4;N2;M0;5,479452055;100;1957;1993;36;Current reformed smoker for < or = 15 years
+TCGA-66-2795-01A-02T-0981-13;1940;24897;2008;NA;male;NA;NA;122;1;Alive;122;Stage IIIB;T4;N1;M0;4,712328767;86;1965;2008;43;Current reformed smoker for < or = 15 years
+TCGA-66-2800-01A-01T-1517-13;1934;25810;2004;NA;male;NA;NA;1492;1;Alive;1492;Stage IIIB;T4;N0;M0;4,109589041;75;1950;2000;50;Current reformed smoker for < or = 15 years
