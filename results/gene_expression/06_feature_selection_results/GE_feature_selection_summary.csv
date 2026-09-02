@@ -1,0 +1,10 @@
+parameter;value
+total_genes;1225
+absolute_top_percent;5%
+relative_top_percent;5%
+top_percent_cutoff;62
+robust_candidate_genes;43
+high_confidence_absolute_cutoff;20
+high_confidence_relative_cutoff;20
+high_confidence_genes;10
+consensus_ranking_rule;mean of absolute and relative spectral ranks
