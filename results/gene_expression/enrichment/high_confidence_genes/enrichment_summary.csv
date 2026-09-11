@@ -1,0 +1,5 @@
+Database;EnrichR_library;Input_genes;Total_terms;Significant_terms;Minimum_adjusted_p_value
+DisGeNET;DisGeNET;10;533;80;0,0333288384775346
+KEGG;KEGG_2026;10;14;0;0,0604103542033404
+GO_Biological;GO_Biological_Process_2026;10;157;90;0,00369626970816453
+GO_Molecular;GO_Molecular_Function_2026;10;42;13;0,0261965439190763
