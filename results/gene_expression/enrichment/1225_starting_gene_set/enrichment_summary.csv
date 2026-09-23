@@ -1,0 +1,5 @@
+"Database";"Total_terms";"Significant_terms";"Min_adjusted_P_value"
+"DisGeNET";7834;2020;6,72227376968674e-104
+"KEGG";325;83;1,57344853777653e-13
+"GO_Biological";4266;665;4,14239716727367e-12
+"GO_Molecular";851;64;4,40275354770548e-05
