@@ -1,0 +1,8 @@
+﻿metric;value
+MSE;2,7803339435195085e-06
+RMSE;0,0016674333400527616
+MAE;0,001260986551642418
+global_R_squared;0,9999971985816956
+original_reconstructed_correlation;0,9999986568758656
+pairwise_distance_Pearson;0,9852852821350098
+pairwise_distance_Spearman;0,9779469045161697
