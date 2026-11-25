@@ -1,0 +1,13 @@
+modality;analysis;tissue;n_patients
+Gene;A_Paired;Normal;49
+Gene;A_Paired;Tumor;49
+Gene;B_Thesis;Tumor;103
+Gene;B_Thesis;Normal;49
+Gene;C_Full;Tumor;501
+Gene;C_Full;Normal;49
+miRNA;A_Paired;Normal;45
+miRNA;A_Paired;Tumor;45
+miRNA;B_Thesis;Tumor;106
+miRNA;B_Thesis;Normal;45
+miRNA;C_Full;Tumor;478
+miRNA;C_Full;Normal;45

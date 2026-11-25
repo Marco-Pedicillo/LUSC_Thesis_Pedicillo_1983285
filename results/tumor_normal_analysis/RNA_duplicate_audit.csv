@@ -1,0 +1,2 @@
+patient_id;tissue;n_candidates;candidate_barcodes;chosen_barcode;selection_priority
+TCGA-21-1076;Tumor;2;TCGA-21-1076-01A-01R-0692-07 | TCGA-21-1076-01A-02R-0692-07;TCGA-21-1076-01A-01R-0692-07;1
